@@ -1,0 +1,7 @@
+{
+  "name": "Bloomingdale Job & Visa Center",
+  "description": "A mobile-first platform for job seekers and visa applicants to manage profiles, upload CVs, and access premium career services.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
